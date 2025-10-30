@@ -1,0 +1,180 @@
+:root{
+  --brand:#cc182d;        /* teal */
+  --brand-2:#c71524;      /* lighter teal */
+  --text:#0b1220;
+  --bg:#ffffff;
+  --muted:#667085;
+  --card:#f8fafc;
+}
+
+html:focus-within { scroll-behavior: smooth; }
+* { box-sizing: border-box; }
+body{
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji","Segoe UI Emoji";
+  color: var(--text);
+  background: var(--bg);
+}
+
+/* Navbar */
+.navbar{
+  border-bottom: 1px solid #e5e7eb;
+}
+.navbar-brand{
+  font-weight: 800; letter-spacing:.5px;
+}
+.brand-badge{
+  background: var(--brand);
+  color:#fff;
+  padding:.25rem .5rem;
+  border-radius:.5rem;
+  font-weight:700;
+}
+
+/* Hero */
+.hero {
+  background: url('home\ page1.jpg') center center/cover no-repeat;
+  min-height: 100vh;               /* full height of the window */
+  width: 100%;                     /* full width of the window */
+  position: relative;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55); /* overlay to make text readable */
+  z-index: 0;
+}
+
+.hero .container {
+  position: relative;
+  z-index: 1;
+}
+
+
+/* Cards */
+.menu-card{
+  border:1px solid #e5e7eb;
+  background: var(--card);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.menu-card:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(2,8,23,.08);
+}
+
+/* Buttons */
+.btn-brand{
+  background: var(--brand);
+  color:#fff;
+}
+.btn-brand:hover, .btn-brand:focus{
+  background: var(--brand-2); color:#042f2e;
+}
+
+/* Footer */
+footer{
+  border-top:1px solid #e5e7eb;
+  color: var(--muted);
+}
+
+/* Accessibility helpers */
+.skip-link{
+  position: absolute; left:-9999px; top:auto; width:1px; height:1px; overflow:hidden;
+}
+.skip-link:focus{
+  position: static; width:auto; height:auto; padding:.5rem 1rem; background:#fff; border:2px solid var(--brand);
+}
+:focus-visible{
+  outline: 3px solid var(--brand-2);
+  outline-offset: 2px;
+}
+
+/* Table (cart) */
+.table thead th{
+  background:#f1f5f9;
+}
+
+/* Badges */
+.price{
+  font-weight:700; color: var(--brand);
+}
+
+/* Forms */
+.form-text-muted{ color: var(--muted); }
+/* === LOGO STYLING (always on the left, visible, clean) === */
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* space between logo and text */
+}
+
+.logo-img {
+  width: 60px;            /* logo size (adjust as needed) */
+  height: auto;           /* keep proportions */
+  border-radius: 6px;     /* slightly rounded edges */
+  object-fit: contain;    /* keeps full logo visible */
+}
+
+.navbar {
+  background-color: #ffffff;  /* clean white background */
+  padding: 10px 20px;         /* extra space around logo */
+  border-bottom: 2px solid var(--brand); /* subtle red underline */
+}
+
+/* keep your brand name red to match your theme */
+.navbar-brand span {
+  color: var(--brand);
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+.navbar-brand span {
+  display: none;
+}
+
+/* --- Logo Only --- */
+.logo-img {
+  width: 55px;          /* change size if you want smaller or larger */
+  height: auto;
+  object-fit: contain;  /* keeps shape correct */
+  display: block;
+}
+
+/* make sure old text styles don't apply anymore */
+.navbar-brand span {
+  display: none !important;
+}
+
+/* optional: align the logo vertically with navbar */
+.navbar-brand {
+  display: flex;
+  align-items: center;
+}
+/* --- NAVBAR LOGO (force consistent look) --- */
+.logo-img {
+  display: block;
+  width: 56px;          /* tweak size here if needed */
+  height: auto;
+  object-fit: contain;  /* prevents squish/crop */
+}
+
+/* Make sure no leftover brand text appears */
+.navbar-brand span { display: none !important; }
+
+/* Keep the logo centered vertically in the navbar */
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  padding-top: .25rem;
+  padding-bottom: .25rem;
+}
+
+/* Safety: kill any old badge styles */
+.brand-badge { display: none !important; }
+
+

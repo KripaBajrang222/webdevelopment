@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu — Spice & Slice</title>
+  <meta name="description" content="Order pizzas, bowls, and desserts from Spice & Slice.">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- ✅ Bootstrap Icons for social icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .menu-card img{
+      width:100%;
+      height:230px;        /* all images same height */
+      object-fit:cover;    /* crops edges but keeps nice proportions */
+      border-radius:8px 8px 0 0;
+    }
+    /* nice hover for icons */
+    footer a:hover{ color:#d9534f; }
+  </style>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-white sticky-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html" aria-label="Spice & Slice Home">
+      <img src="spiceslice.jpeg" alt="Spice & Slice Logo" class="logo-img">
+      <span class="fw-bold">Spice & Slice</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div id="mainNav" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="menu.html">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item">
+          <a class="btn btn-sm btn-brand ms-lg-2" href="cart.html">Cart (<span data-cart-count>0</span>)</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main id="main" class="container my-5">
+  <h1 class="h3 mb-4 text-center">Our Menu</h1>
+
+  <!-- 🍕 PIZZAS -->
+  <h2 class="h5 mb-3">Pizzas</h2>
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3 mb-4">
+    <div class="col">
+      <div class="card menu-card h-100">
+        <img src="margretapizza.jpg" alt="Margherita Pizza" class="card-img-top">
+        <div class="card-body">
+          <h3 class="h5">Margherita Pizza</h3>
+          <p>Classic tomato, mozzarella, and basil.</p>
+          <p class="price">£8.99</p>
+          <button class="btn btn-brand" data-add data-id="p1" data-name="Margherita Pizza" data-price="8.99">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card menu-card h-100">
+        <img src="peproni pizza.jpg" alt="Pepperoni Pizza" class="card-img-top">
+        <div class="card-body">
+          <h3 class="h5">Pepperoni Pizza</h3>
+          <p>Spicy pepperoni, mozzarella, and oregano.</p>
+          <p class="price">£10.49</p>
+          <button class="btn btn-brand" data-add data-id="p2" data-name="Pepperoni Pizza" data-price="10.49">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card menu-card h-100">
+        <img src="SPICENSLICE SPECIAL.jpg" alt="Spice & Slice Special Pizza" class="card-img-top">
+        <div class="card-body">
+          <h3 class="h5">Spice & Slice Special</h3>
+          <p>Half chicken tikka, half classic margherita — the best of both worlds.</p>
+          <p class="price">£11.49</p>
+          <button type="button" class="btn btn-brand"
+                  data-add data-id="p10" data-name="Spice & Slice Special" data-price="11.49">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 🥣 BOWLS -->
+  <h2 class="h5 mb-3">Bowls</h2>
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3 mb-4">
+    <div class="col">
+      <div class="card menu-card h-100">
+        <img src="chickenbowl.jpg" alt="Chicken Bowl" class="card-img-top">
+        <div class="card-body">
+          <h3 class="h5">Chicken Bowl</h3>
+          <p>Grilled chicken served with rice and curry sauce.</p>
+          <p class="price">£9.99</p>
+          <button class="btn btn-brand" data-add data-id="p3" data-name="Chicken Bowl" data-price="9.99">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card menu-card h-100">
+        <img src="veggi bowl.jpg" alt="Veggie Bowl" class="card-img-top">
+        <div class="card-body">
+          <h3 class="h5">Veggie Bowl</h3>
+          <p>Mixed vegetables and spices served with basmati rice.</p>
+          <p class="price">£8.50</p>
+          <button class="btn btn-brand" data-add data-id="p4" data-name="Veggie Bowl" data-price="8.50">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card menu-card h-100">
+        <img src="Peri Peri Paneer Rice Bowl.jpg" alt="Chilli Paneer Bowl" class="card-img-top">
+        <div class="card-body">
+          <h3 class="h5">Chilli Paneer Bowl (V)</h3>
+          <p>Indo-Chinese style paneer tossed in a tangy chilli sauce over rice.</p>
+          <p class="price">£8.99</p>
+          <button type="button" class="btn btn-brand"
+                  data-add data-id="p11" data-name="Chilli Paneer Bowl" data-price="8.99">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sides -->
+  <h2 class="h5 mb-3 mt-4">Sides</h2>
+  <div class="row g-3 mb-4">
+    <div class="col-md-4">
+      <div class="card menu-card h-100">
+        <img src="rolls.jpg" alt="Chicken Kathi Roll" class="card-img-top">
+        <div class="card-body">
+          <h3 class="h5">Chicken Kathi Roll</h3>
+          <p>Spicy chicken wrapped in soft paratha with mint chutney.</p>
+          <p class="price">£6.99</p>
+          <button type="button" class="btn btn-brand"
+                  data-add data-id="p12" data-name="Chicken Kathi Roll" data-price="6.99">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card menu-card h-100">
+        <img src="loaded masala fries.jpg" alt="Loaded Masala Fries" class="card-img-top">
+        <div class="card-body">
+          <h3 class="h5">Loaded Masala Fries</h3>
+          <p>Fries with cheese, masala spices, and fresh coriander.</p>
+          <p class="price">£4.50</p>
+          <button type="button" class="btn btn-brand"
+                  data-add data-id="p13" data-name="Loaded Masala Fries" data-price="4.50">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card menu-card h-100">
+        <img src="chicken bites.jpg" alt="Tandoori Chicken Bites" class="card-img-top">
+        <div class="card-body">
+          <h3 class="h5">Tandoori Chicken Bites</h3>
+          <p>Smoky, juicy chicken pieces with a cool mint dip.</p>
+          <p class="price">£5.99</p>
+          <button type="button" class="btn btn-brand"
+                  data-add data-id="p14" data-name="Tandoori Chicken Bites" data-price="5.99">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 🍰 DESSERTS -->
+  <h2 class="h5 mb-3">Desserts</h2>
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3 mb-4">
+    <div class="col">
+      <div class="card menu-card h-100">
+        <img src="chocolate_browine.jpg" alt="Chocolate Brownie" class="card-img-top">
+        <div class="card-body">
+          <h3 class="h5">Chocolate Brownie</h3>
+          <p>Rich cocoa brownie with a gooey centre.</p>
+          <p class="price">£3.50</p>
+          <button class="btn btn-brand" data-add data-id="p5" data-name="Chocolate Brownie" data-price="3.50">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card menu-card h-100">
+        <img src="Cheesecake.jpg" alt="Cheesecake" class="card-img-top">
+        <div class="card-body">
+          <h3 class="h5">Cheesecake</h3>
+          <p>Classic vanilla cheesecake with biscuit base.</p>
+          <p class="price">£3.95</p>
+          <button class="btn btn-brand" data-add data-id="p6" data-name="Cheesecake" data-price="3.95">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card menu-card h-100">
+        <img src="kulfi.jpg" alt="Mango Kulfi Sundae" class="card-img-top">
+        <div class="card-body">
+          <h3 class="h5">Mango Kulfi Sundae</h3>
+          <p>Creamy kulfi layered with mango purée and nuts.</p>
+          <p class="price">£3.99</p>
+          <button type="button" class="btn btn-brand"
+                  data-add data-id="p15" data-name="Mango Kulfi Sundae" data-price="3.99">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Drinks -->
+  <h2 class="h5 mb-3 mt-4">Drinks</h2>
+  <div class="row g-3">
+    <div class="col-md-4">
+      <div class="card menu-card h-100">
+        <img src="chai latte.jpg" alt="Masala Chai Latte" class="card-img-top">
+        <div class="card-body">
+          <h3 class="h5">Masala Chai Latte</h3>
+          <p>Comforting spiced tea with milk, our house blend.</p>
+          <p class="price">£2.50</p>
+          <button type="button" class="btn btn-brand"
+                  data-add data-id="p16" data-name="Masala Chai Latte" data-price="2.50">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card menu-card h-100">
+        <img src="rose lemonade.jpg" alt="Rose Lemonade" class="card-img-top">
+        <div class="card-body">
+          <h3 class="h5">Rose Lemonade</h3>
+          <p>Refreshing lemonade with a floral twist.</p>
+          <p class="price">£2.75</p>
+          <button type="button" class="btn btn-brand"
+                  data-add data-id="p17" data-name="Rose Lemonade" data-price="2.75">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card menu-card h-100">
+        <img src="coke.jpg" alt="Coke" class="card-img-top">
+        <div class="card-body">
+          <h3 class="h5">Coke</h3>
+          <p>Classic refreshment.</p>
+          <p class="price">£1.99</p>
+          <button type="button" class="btn btn-brand"
+                  data-add data-id="p18" data-name="Coke" data-price="1.99">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- ✅ FOOTER with social icons -->
+<footer class="py-4 mt-5 bg-light border-top">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+    <p class="mb-0">© <span id="year"></span> Spice & Slice. All rights reserved.</p>
+
+    <div class="d-flex align-items-center">
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="text-dark fs-4 me-3" aria-label="Instagram">
+        <i class="bi bi-instagram"></i>
+      </a>
+      <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="text-dark fs-4 me-3" aria-label="Facebook">
+        <i class="bi bi-facebook"></i>
+      </a>
+      <a href="https://x.com/" target="_blank" rel="noopener" class="text-dark fs-4" aria-label="Twitter">
+        <i class="bi bi-twitter-x"></i>
+      </a>
+    </div>
+  </div>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
